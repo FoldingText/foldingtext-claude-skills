@@ -1,0 +1,23 @@
+{
+  "name": "foldingtext-skills",
+  "owner": {
+    "name": "David Croy",
+    "email": "support@doubledogsoftware.com"
+  },
+  "metadata": {
+    "description": "Claude Code skills for creating FoldingText extensions, plugins, and themes",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "foldingtext-skills",
+      "description": "Skills for scaffolding FoldingText plugins and themes — create-plugin and create-theme",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/create-plugin",
+        "./skills/create-theme"
+      ]
+    }
+  ]
+}
